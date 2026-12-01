@@ -1,7 +1,7 @@
 {
-  "sha": "73d372658df2d76583f5937eac32d3140bf00dc3",
-  "projectId": "78ec3842-2e26-4489-b83c-fcaee125cc68",
-  "editorId": "29c78c8b-bafa-4bf0-a811-35690caf83a2",
+  "sha": "8a09daaa72ff5bd5e6e64b1ea58c8624c8f127dc",
+  "projectId": "159ce838-9aae-46e2-8a26-96ac59ad5f6f",
+  "editorId": "3cb068e7-b777-4d77-a4b0-3ebd535a3b40",
   "skillsCount": 1,
   "skillNames": [
     "motion-director"
@@ -17,8 +17,8 @@
     ]
   },
   "render": {
-    "jobId": "9fae292a60af4e58a93c0e8e564f17a4",
-    "editorId": "29c78c8b-bafa-4bf0-a811-35690caf83a2",
+    "jobId": "de718dcde11049468601bcde3eaa6945",
+    "editorId": "3cb068e7-b777-4d77-a4b0-3ebd535a3b40",
     "path": "cli_motion_receipt.mp4",
     "width": 640,
     "height": 360,
