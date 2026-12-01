@@ -1,0 +1,37 @@
+{
+  "sha": "73d372658df2d76583f5937eac32d3140bf00dc3",
+  "projectId": "78ec3842-2e26-4489-b83c-fcaee125cc68",
+  "editorId": "29c78c8b-bafa-4bf0-a811-35690caf83a2",
+  "skillsCount": 1,
+  "skillNames": [
+    "motion-director"
+  ],
+  "inspect": {
+    "ok": true,
+    "mode": "overview",
+    "frameCount": 3,
+    "times": [
+      0.5,
+      1.1,
+      1.7
+    ]
+  },
+  "render": {
+    "jobId": "9fae292a60af4e58a93c0e8e564f17a4",
+    "editorId": "29c78c8b-bafa-4bf0-a811-35690caf83a2",
+    "path": "cli_motion_receipt.mp4",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "duration": 2.0
+  },
+  "ffprobe": {
+    "codec_name": "h264",
+    "width": 640,
+    "height": 360,
+    "r_frame_rate": "30/1",
+    "duration": "2.000000",
+    "nb_frames": "60"
+  },
+  "bytes": 33953
+}
