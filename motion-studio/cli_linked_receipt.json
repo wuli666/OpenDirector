@@ -1,0 +1,313 @@
+{
+  "testedHeadSha": "b1fcfed762013e5af17ff0f44d9fe9971ed6d09c",
+  "projectId": "c89a6904-2b2f-4acc-9561-a17f69a1e371",
+  "sourceMotionItemId": "3e9cda03-c430-4e10-9dc9-a521ba591a9b",
+  "sourceMotionEditorId": "0a3f0218-f3c9-4a84-bc5d-b9c763a06668",
+  "operationId": "48c06156-9fe4-4272-ad91-39e7bef3ae0a",
+  "audioMixSchedule": {
+    "bgmInput": "bgm-warm-pad.wav (C-major triad 261.63/329.63/392.00 Hz, 48 kHz stereo)",
+    "bgmAudibleWindowSeconds": [
+      0.0,
+      3.0
+    ],
+    "audioVolume": 0.65,
+    "videoClipInput": "clip-with-chime.mp4 (880 Hz bell chime + video clip)",
+    "videoClipAudibleWindowSeconds": [
+      0.7,
+      2.3
+    ],
+    "videoAudioVolume": 0.45,
+    "measuredRmsDbBgmOnly_0.1_to_0.6s": -16.040273,
+    "measuredRmsDbCombined_0.85_to_2.05s": -15.914713
+  },
+  "commands": [
+    "opendirector --project c89a6904-2b2f-4acc-9561-a17f69a1e371 project create --name 'CLI Motion Linked Receipt'",
+    "opendirector --project c89a6904-2b2f-4acc-9561-a17f69a1e371 asset import brand-logo.png --kind image",
+    "opendirector --project c89a6904-2b2f-4acc-9561-a17f69a1e371 asset import bgm-warm-pad.wav --kind audio",
+    "opendirector --project c89a6904-2b2f-4acc-9561-a17f69a1e371 asset import clip-with-chime.mp4 --kind video",
+    "opendirector --project c89a6904-2b2f-4acc-9561-a17f69a1e371 editor create --document '<motion EditorDocument>'",
+    "opendirector --project c89a6904-2b2f-4acc-9561-a17f69a1e371 canvas show --item '<motion CanvasItem>'",
+    "opendirector --project c89a6904-2b2f-4acc-9561-a17f69a1e371 --operation-id 48c06156-9fe4-4272-ad91-39e7bef3ae0a motion render --publish-item-id 3e9cda03-c430-4e10-9dc9-a521ba591a9b --title 'CLI Linked Audio Mix.mp4' --output cli_linked_motion.mp4"
+  ],
+  "projectCreateReceipt": {
+    "commandId": "e305fb67-dd03-48b3-831b-bcd0d51551ee",
+    "projectId": "c89a6904-2b2f-4acc-9561-a17f69a1e371",
+    "inputFingerprint": "9115c92fd5590ed7ac9801a45b1618041277fd9eeff1f6d2a26fadddea7e7f3d",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "project",
+        "id": "c89a6904-2b2f-4acc-9561-a17f69a1e371",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 1
+  },
+  "motionCanvasShowReceipt": {
+    "commandId": "49e7bb17-2357-4c3a-b429-66aebbccbc73",
+    "projectId": "c89a6904-2b2f-4acc-9561-a17f69a1e371",
+    "inputFingerprint": "a93887338c7dc2f069d81cf40783d93cce836e87d865e210f7a750ceeeffc4a5",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "canvas_item",
+        "id": "3e9cda03-c430-4e10-9dc9-a521ba591a9b",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 6,
+    "canvasItems": [
+      {
+        "id": "3e9cda03-c430-4e10-9dc9-a521ba591a9b",
+        "kind": "motion",
+        "revision": 1,
+        "parentId": null,
+        "position": {
+          "x": 120.0,
+          "y": 80.0
+        },
+        "width": 352.0,
+        "height": 198.0,
+        "visible": true,
+        "coordinateSpace": "canvas"
+      }
+    ],
+    "itemIds": [
+      "3e9cda03-c430-4e10-9dc9-a521ba591a9b"
+    ],
+    "itemId": "3e9cda03-c430-4e10-9dc9-a521ba591a9b"
+  },
+  "motionRenderPublishReceipt": {
+    "commandId": "48c06156-9fe4-4272-ad91-39e7bef3ae0a",
+    "projectId": "c89a6904-2b2f-4acc-9561-a17f69a1e371",
+    "inputFingerprint": "26ef34174ec4a7b725948201c025ab7de7fe8054db76bbd371e73aba0d7f6450",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "asset",
+        "id": "bb4b743d-d3c4-503e-9c96-2e20cbaa52b5",
+        "revision": 2
+      },
+      {
+        "objectType": "canvas_item",
+        "id": "f6a730b8-b730-5261-9a76-b5806359c704",
+        "revision": 1
+      },
+      {
+        "objectType": "editor_document",
+        "id": "f5ab9946-7169-569d-80db-c8a693c86c48",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 8,
+    "sourceItemId": "3e9cda03-c430-4e10-9dc9-a521ba591a9b",
+    "sourceEditorId": "0a3f0218-f3c9-4a84-bc5d-b9c763a06668",
+    "executionDocumentId": "f5ab9946-7169-569d-80db-c8a693c86c48",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "duration": 3.0,
+    "outputItemId": "f6a730b8-b730-5261-9a76-b5806359c704",
+    "assetId": "bb4b743d-d3c4-503e-9c96-2e20cbaa52b5",
+    "editorId": "0a3f0218-f3c9-4a84-bc5d-b9c763a06668",
+    "jobId": "873124390cf04678ac567e2ab6602e7f",
+    "path": "cli_linked_motion.mp4",
+    "canvasItems": [
+      {
+        "id": "f6a730b8-b730-5261-9a76-b5806359c704",
+        "kind": "video",
+        "revision": 1,
+        "parentId": null,
+        "position": {
+          "x": 572.0,
+          "y": 80.0
+        },
+        "width": 352.0,
+        "height": 198.0,
+        "visible": true,
+        "coordinateSpace": "canvas"
+      }
+    ],
+    "assetIds": [
+      "bb4b743d-d3c4-503e-9c96-2e20cbaa52b5"
+    ],
+    "itemIds": [
+      "f6a730b8-b730-5261-9a76-b5806359c704"
+    ],
+    "itemId": "f6a730b8-b730-5261-9a76-b5806359c704"
+  },
+  "idempotentReplayReceipt": {
+    "replayed": true,
+    "commandId": "48c06156-9fe4-4272-ad91-39e7bef3ae0a",
+    "projectId": "c89a6904-2b2f-4acc-9561-a17f69a1e371",
+    "inputFingerprint": "26ef34174ec4a7b725948201c025ab7de7fe8054db76bbd371e73aba0d7f6450",
+    "status": "applied",
+    "changed": [
+      {
+        "objectType": "asset",
+        "id": "bb4b743d-d3c4-503e-9c96-2e20cbaa52b5",
+        "revision": 2
+      },
+      {
+        "objectType": "canvas_item",
+        "id": "f6a730b8-b730-5261-9a76-b5806359c704",
+        "revision": 1
+      },
+      {
+        "objectType": "editor_document",
+        "id": "f5ab9946-7169-569d-80db-c8a693c86c48",
+        "revision": 1
+      }
+    ],
+    "jobIds": [],
+    "issues": [],
+    "eventCursor": 8,
+    "sourceItemId": "3e9cda03-c430-4e10-9dc9-a521ba591a9b",
+    "sourceEditorId": "0a3f0218-f3c9-4a84-bc5d-b9c763a06668",
+    "executionDocumentId": "f5ab9946-7169-569d-80db-c8a693c86c48",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "duration": 3.0,
+    "outputItemId": "f6a730b8-b730-5261-9a76-b5806359c704",
+    "assetId": "bb4b743d-d3c4-503e-9c96-2e20cbaa52b5",
+    "editorId": "0a3f0218-f3c9-4a84-bc5d-b9c763a06668",
+    "path": "cli_linked_motion.mp4",
+    "canvasItems": [
+      {
+        "id": "f6a730b8-b730-5261-9a76-b5806359c704",
+        "kind": "video",
+        "revision": 1,
+        "parentId": null,
+        "position": {
+          "x": 572.0,
+          "y": 80.0
+        },
+        "width": 352.0,
+        "height": 198.0,
+        "visible": true,
+        "coordinateSpace": "canvas"
+      }
+    ],
+    "assetIds": [
+      "bb4b743d-d3c4-503e-9c96-2e20cbaa52b5"
+    ],
+    "itemIds": [
+      "f6a730b8-b730-5261-9a76-b5806359c704"
+    ],
+    "itemId": "f6a730b8-b730-5261-9a76-b5806359c704"
+  },
+  "persistedOutputCanvasItem": {
+    "id": "f6a730b8-b730-5261-9a76-b5806359c704",
+    "projectId": "c89a6904-2b2f-4acc-9561-a17f69a1e371",
+    "revision": 1,
+    "kind": "video",
+    "title": "CLI Linked Audio Mix.mp4",
+    "position": {
+      "x": 572.0,
+      "y": 80.0
+    },
+    "width": 352.0,
+    "height": 198.0,
+    "zIndex": 0,
+    "locked": false,
+    "visible": true,
+    "parentId": null,
+    "tags": [],
+    "binding": {
+      "role": "material",
+      "objectRef": {
+        "assetId": "bb4b743d-d3c4-503e-9c96-2e20cbaa52b5",
+        "revision": 1,
+        "fingerprint": "sha256:eb379f52dc5d1d6d49edc0803959b3d70cdffdc540d49c14975a3d4f1232729d",
+        "kind": "video"
+      }
+    },
+    "editors": []
+  },
+  "persistedOutputAssetMetadata": {
+    "mimeType": "video/mp4",
+    "size": 100609,
+    "width": 640,
+    "height": 360,
+    "durationSeconds": 3.0,
+    "frameRate": 30.0,
+    "hasAudio": true,
+    "sampleRate": null,
+    "channels": null,
+    "videoCodec": "h264",
+    "audioCodecs": [
+      "aac"
+    ]
+  },
+  "persistedOutputAssetProvenance": {
+    "source": "rendered",
+    "jobId": null,
+    "toolTaskId": null,
+    "sourceItemId": "3e9cda03-c430-4e10-9dc9-a521ba591a9b",
+    "editorDocumentId": "f5ab9946-7169-569d-80db-c8a693c86c48",
+    "editorRevision": 1,
+    "sources": [
+      {
+        "assetId": "73f71e39-4893-50e2-af72-c0f37929c74e",
+        "revision": 1,
+        "fingerprint": "sha256:bdf1540d207604a638e8ac0d569eb59ef5a425c9ae11ff4acff383fee73f9bc2",
+        "kind": "image"
+      },
+      {
+        "assetId": "0179674c-b35b-5e24-9c16-c398646350d4",
+        "revision": 1,
+        "fingerprint": "sha256:ade9e6a0e40ba6bc01f451c19d5e1c7e32f089982792e05a6541f90e218903df",
+        "kind": "audio"
+      },
+      {
+        "assetId": "68bae18d-c2fa-5d83-90c7-6f92c3f60dfe",
+        "revision": 1,
+        "fingerprint": "sha256:5f4667fe016c9643ef0060de85c8c0ae91f5788c7e46bc746075ddc357ee2346",
+        "kind": "video"
+      }
+    ],
+    "inputFingerprint": null,
+    "agentRunId": null,
+    "agentRuntime": null,
+    "modelSnapshot": null,
+    "prompt": null,
+    "importedFrom": null
+  },
+  "projectedCanvasEdge": {
+    "id": "publication:f6a730b8-b730-5261-9a76-b5806359c704:bb4b743d-d3c4-503e-9c96-2e20cbaa52b5",
+    "source": "3e9cda03-c430-4e10-9dc9-a521ba591a9b",
+    "target": "f6a730b8-b730-5261-9a76-b5806359c704",
+    "intent": "post_edit_result"
+  },
+  "ffprobe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 640,
+        "height": 360,
+        "r_frame_rate": "30/1",
+        "duration": "3.000000"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "3.000000"
+      }
+    ],
+    "sizeBytes": 100609,
+    "sha256": "sha256:eb379f52dc5d1d6d49edc0803959b3d70cdffdc540d49c14975a3d4f1232729d"
+  }
+}
