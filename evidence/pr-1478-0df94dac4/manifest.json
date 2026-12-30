@@ -1,0 +1,45 @@
+{
+  "head": "0df94dac4a1db752c6aaf86f185df05ffa330351",
+  "zh": {
+    "canvasItems": 6,
+    "references": 6,
+    "mediaJobs": 0,
+    "preReloadRailClear": {
+      "ok": true,
+      "railRight": 131,
+      "minNodeLeft": 151.5
+    },
+    "postReloadRailClear": {
+      "ok": true,
+      "railRight": 131,
+      "minNodeLeft": 151.5
+    }
+  },
+  "en": {
+    "canvasItems": 6,
+    "references": 6,
+    "mediaJobs": 0,
+    "preReloadRailClear": {
+      "ok": true,
+      "railRight": 150.078125,
+      "minNodeLeft": 171.5
+    },
+    "postReloadRailClear": {
+      "ok": true,
+      "railRight": 150.078125,
+      "minNodeLeft": 171.5
+    }
+  },
+  "videoFrames": 66,
+  "files": [
+    "01-canvas-rail-zh.png",
+    "02-studio-script-reopen-zh.png",
+    "03-studio-streaming-breakdown-zh.png",
+    "04-studio-director-table-zh.png",
+    "05-canvas-placed-drafts-zh.png",
+    "06-canvas-rail-en.png",
+    "07-studio-director-table-en.png",
+    "08-canvas-placed-drafts-en.png",
+    "short-drama-studio-0df94dac4-zh.mp4"
+  ]
+}
