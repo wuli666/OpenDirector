@@ -1,5 +1,5 @@
 {
-  "head": "8b6bfdbaf48df1fb58ed48ade69095031d31ef29",
+  "head": "fb7644cb96bfbc286244018e561f0f0ebd810010",
   "zh": {
     "canvasItems": 24,
     "references": 22,
@@ -30,7 +30,7 @@
       "minNodeLeft": 171.5
     }
   },
-  "videoFrames": 62,
+  "videoFrames": 66,
   "files": [
     "01-canvas-rail-zh.png",
     "02-studio-script-reopen-zh.png",
@@ -40,6 +40,6 @@
     "06-canvas-rail-en.png",
     "07-studio-director-table-en.png",
     "08-canvas-placed-drafts-en.png",
-    "short-drama-studio-8b6bfdbaf-zh.mp4"
+    "short-drama-studio-fb7644cb9-zh.mp4"
   ]
 }
